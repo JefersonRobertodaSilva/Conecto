@@ -1,0 +1,14 @@
+package br.uern.conecto.util;
+
+public enum StatusServico {
+    SOLICITADO,
+    AGUARDANDO_PROFISSIONAL,
+    ACEITO,
+    EM_ANALISE,
+    ORCAMENTO_ENVIADO,
+    ORCAMENTO_APROVADO,
+    EM_EXECUCAO,
+    CONCLUIDO,
+    PAGAMENTO_LIBERADO,
+    CANCELADO
+}

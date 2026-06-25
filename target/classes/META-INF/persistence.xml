@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+                                 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd"
+             version="2.2">
+
+    <persistence-unit name="ConectoPU" transaction-type="RESOURCE_LOCAL">
+
+        <class>br.uern.conecto.model.Cliente</class>
+        <class>br.uern.conecto.model.Profissional</class>
+        <class>br.uern.conecto.model.Servico</class>
+        <class>br.uern.conecto.model.Orcamento</class>
+        <class>br.uern.conecto.model.Pagamento</class>
+        <class>br.uern.conecto.model.Especialidade</class>
+        <class>br.uern.conecto.model.Avaliacao</class>
+
+        <properties>
+
+            <property name="javax.persistence.jdbc.driver"
+                      value="org.mariadb.jdbc.Driver"/>
+
+            <property name="javax.persistence.jdbc.url"
+                      value="jdbc:mariadb://localhost:3306/conecto2?characterEncoding=UTF-8&amp;serverTimezone=UTC"/>
+
+            <property name="javax.persistence.jdbc.user"
+                      value="root"/>
+
+            <property name="javax.persistence.jdbc.password"
+                      value="781930"/>
+
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.MariaDB103Dialect"/>
+
+            <!-- 'create' apaga o esquema e reinicia o banco a cada restart. -->
+            <!-- Usar 'update' preserva os dados existentes entre reinícios. -->
+            <property name="hibernate.hbm2ddl.auto"
+                      value="update"/>
+
+            <property name="hibernate.show_sql"
+                      value="true"/>
+
+            <property name="hibernate.format_sql"
+                      value="true"/>
+
+            <!-- UTF-8 -->
+            <property name="hibernate.connection.CharSet"
+                      value="UTF-8"/>
+
+            <property name="hibernate.connection.characterEncoding"
+                      value="UTF-8"/>
+
+            <property name="hibernate.connection.useUnicode"
+                      value="true"/>
+
+        </properties>
+
+    </persistence-unit>
+
+</persistence>
